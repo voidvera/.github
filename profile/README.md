@@ -1,51 +1,38 @@
 ![Void Vera Studio Banner](https://raw.githubusercontent.com/voidvera/.github/main/assets/void-vera-banner.svg)
 
-# Void Vera Studio
+# Void Vera
 
-Local-first Obsidian plugins, native `.base` schemas, JSON Canvas 1.0 blueprints, and academic vault tooling built for people who treat plain Markdown files as permanent infrastructure.
+Local-first Obsidian plugins, native `.base` database views, JSON Canvas 1.0 blueprints, and offline browser migration tools built for plain-text Markdown vaults.
 
-Every repository here ships with zero telemetry, zero remote API lock-in, and full MIT source. Browse the complete plugin catalog at [voidvera.com](https://voidvera.com/), grab ready-to-open [Starter Vaults](https://voidvera.com/starter-vaults/), read technical [Vault Guides](https://voidvera.com/guides/), or explore the community index at [awesome-obsidian-bases](https://github.com/void-vera/awesome-obsidian-bases).
+Every plugin ships with MIT source, zero telemetry, zero remote API lock-in, and full desktop and mobile parity.
 
-## Star-Magnet Cookbooks and Blueprints
+## Quick Start Surfaces
 
-Runnable recipes, benchmark generators, and zero-overlap canvas layouts designed to drop straight into an existing Obsidian vault.
-
-| Repository | Focus | Inside the Repo |
+| Surface | Live URL | What You Get |
 | --- | --- | --- |
-| [obsidian-dataview-to-bases-cookbook](https://gitlab.com/void-vera/obsidian-dataview-to-bases-cookbook) | Bases Migration | 60+ exact Dataview DQL and DataviewJS to native `.base` YAML recipes plus 6 runnable templates |
-| [obsidian-json-canvas-blueprints](https://gitlab.com/void-vera/obsidian-json-canvas-blueprints) | JSON Canvas 1.0 | 15 zero-overlap architecture, SRE, UX, and research `.canvas` blueprints |
-| [obsidian-academic-research-stack](https://gitlab.com/void-vera/obsidian-academic-research-stack) | Academic Workflows | Local-first Zotero, BibTeX, PRISMA screening, meta-analysis, IRB ethics, and grant milestone templates |
-| [obsidian-vault-hygiene-benchmarks](https://gitlab.com/void-vera/obsidian-vault-hygiene-benchmarks) | Large-Vault Scale | Synthetic 10,000-note benchmark generator, YAML schema audit views, and indexing tuning guides |
-| [obsidian-bases-finance-pack](https://gitlab.com/void-vera/obsidian-bases-finance-pack) | 5 runnable Bases finance templates (33 formulas, 16 views) for MRR, runway, LTV/CAC, variance, and sales comp | MIT |
-| [obsidian-bases-engineering-os](https://gitlab.com/void-vera/obsidian-bases-engineering-os) | 5 runnable Bases engineering templates (15 formulas, 16 views) for DORA, tech debt, ADRs, SLOs, and releases | MIT |
+| BRAT Beta Install | [voidvera.com/brat/](https://voidvera.com/brat/) | Verified `owner/repo` install strings and SHA-256 release checksums for flagship Obsidian plugins |
+| Offline Browser Tools | [voidvera.com/tools/](https://voidvera.com/tools/) | Client-side converters for Dataview, Notion, CSV, and Zotero BibTeX to native `.base` YAML with zero uploads |
+| Starter Vaults | [voidvera.com/starter-vaults/](https://voidvera.com/starter-vaults/) | Free Bases Lite starter vault plus 15 pre-wired companion starter vaults ($19 to $29 individually or $79 All-Access bundle) |
+| Academic Lab & Invoices | [voidvera.com/academic-lab/invoice/](https://voidvera.com/academic-lab/invoice/) | $249 University Lab licenses and $490 50-seat Department Net-30 PO/invoice packets |
 
-## Flagship Obsidian Plugins
+## Flagship MIT Obsidian Plugins
 
-Five core plugins built around native Obsidian Bases, task frontmatter pipelines, and local citation graphs.
-
-| Plugin | Primary Job | Core Surface |
+| Plugin | Repository | Primary Capability |
 | --- | --- | --- |
-| [bases-milestone-roadmap](https://gitlab.com/void-vera/bases-milestone-roadmap) | Horizontal milestone roadmaps from Bases start and due dates | Computes schedule slack and flags overdue deliverables |
-| [bases-dataview-migrator](https://gitlab.com/void-vera/bases-dataview-migrator) | Converts Dataview TABLE and LIST blocks into `.base` views | Rewrites inline `key:: value` fields into typed YAML frontmatter |
-| [bases-task-bridge](https://gitlab.com/void-vera/bases-task-bridge) | Aggregates Markdown checklist items into frontmatter properties | Exposes due dates, overdue counts, and completion ratios to Bases |
-| [bases-formula-inspector](https://gitlab.com/void-vera/bases-formula-inspector) | Audits and validates `.base` filter expressions and formulas | Explains evaluation trees and catches broken property references |
-| [academic-citation-graph](https://gitlab.com/void-vera/academic-citation-graph) | Maps internal `@citekey` and wikilink citations across literature notes | Surfaces foundational papers, citation hubs, and orphan references |
+| Bases Milestone Roadmap | [void-vera/bases-milestone-roadmap](https://github.com/void-vera/bases-milestone-roadmap) | Renders horizontal milestone roadmaps from Bases start and due dates, calculates slack, and exports Markdown summaries |
+| Bases Dataview Migrator | [void-vera/bases-dataview-migrator](https://github.com/void-vera/bases-dataview-migrator) | Converts Dataview `TABLE` and `LIST` queries and inline `key:: value` fields into native `.base` views and YAML frontmatter |
+| Obsidian Bases Starter Kit | [void-vera/obsidian-bases-starter-kit](https://github.com/void-vera/obsidian-bases-starter-kit) | Free MIT-licensed Obsidian 1.9+ starter vault with three runnable `.base` views and typed YAML sample notes |
+| Awesome Obsidian Bases | [void-vera/awesome-obsidian-bases](https://github.com/void-vera/awesome-obsidian-bases) | Curated Obsidian Bases formula cookbook, Dataview migration reference tables, and JSON Canvas 1.0 patterns |
 
-## Verification Pipeline
+## Verification Standards
 
-![Verification Pipeline](https://raw.githubusercontent.com/voidvera/.github/main/assets/quality-pipeline.svg)
+1. Pure TypeScript core modules under 30 KB with Vitest behavioral suites and zero Node.js built-ins for iOS and Android parity.
+2. Strict static gates via `tsc --noEmit` and `eslint-plugin-obsidianmd` with zero warnings, zero `innerHTML`, and zero telemetry.
+3. Reproducible release verification with SHA-256 checksums and real Obsidian runtime checks over Chrome DevTools Protocol.
 
-Every plugin follows a strict five-stage release path before a tag is pushed. Business logic lives in pure TypeScript modules under 30 KB with zero Obsidian DOM coupling so parsers, date math, and YAML transforms run directly under Vitest with 200+ assertions and mutation checks. Static gates enforce zero ESLint and Obsidian review-bot warnings. Before release, each bundle boots inside live Obsidian v1.16.2 over Chrome DevTools Protocol against a real fixture vault to verify command registration, file writes, and cleanup on unload.
+## Support and Documentation
 
-## Studio Index and Resources
-
-| Resource | Destination | What You Get |
-| --- | --- | --- |
-| Studio Home | [voidvera.com](https://voidvera.com/) | Searchable index of 270 audited Obsidian plugins and release notes |
-| Starter Vaults | [voidvera.com/starter-vaults/](https://voidvera.com/starter-vaults/) | 12 downloadable local-first vaults prewired with Bases and Canvas |
-| Technical Guides | [voidvera.com/guides/](https://voidvera.com/guides/) | 100 zero-slop field manuals on YAML schemas, Bases formulas, and vault speed |
-| Awesome Bases | [github.com/void-vera/awesome-obsidian-bases](https://github.com/void-vera/awesome-obsidian-bases) | Curated directory of native Obsidian Bases plugins, views, and specs |
-
-## License
-
-All repositories in this studio are released under the MIT License. See [LICENSE](LICENSE) for full terms.
+- Studio home and full catalog at [voidvera.com](https://voidvera.com/)
+- Compare Obsidian Bases against Dataview, Notion, Airtable, and Zotero at [voidvera.com/compare/](https://voidvera.com/compare/)
+- Support open-source MIT maintenance via [GitHub Sponsors](https://github.com/sponsors/void-vera)
+- Machine-readable documentation index at [voidvera.com/llms.txt](https://voidvera.com/llms.txt)
